@@ -16,7 +16,7 @@ export const contact = {
   // Display form of the same number.
   phoneLabel: '+234 707 703 2733',
   whatsapp: 'https://wa.me/2347077032733',
-  address: '41/42 Gbola Onibiyo Street, Ahmadiya, Lagos',
+  address: '21 Adigun Street, Off Aderukpoko, Ahmadiyya, Lagos',
 };
 
 export const social = [
